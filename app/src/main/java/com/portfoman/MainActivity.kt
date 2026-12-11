@@ -38,6 +38,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.portfoman.data.AccountEntity
+import com.portfoman.data.CategoryEntity
 import com.portfoman.data.FinanceRepository
 import com.portfoman.data.TransactionEntity
 import com.portfoman.sms.SmsInboxImporter
